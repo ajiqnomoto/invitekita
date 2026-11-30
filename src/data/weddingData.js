@@ -1,3 +1,5 @@
+const BASE = import.meta.env.BASE_URL;
+
 export const WEDDING_SAMPLE = {
   bride: {
     shortName: 'Afifah',
@@ -123,10 +125,10 @@ export const WEDDING_SAMPLE = {
     },
   ],
   photos: {
-    editorial: '/images/couple-editorial.jpg',
-    monochrome: '/images/couple-monochrome.jpg',
-    garden: '/images/couple-garden.jpg',
-    venue: '/images/venue-klgcc.jpg',
+    editorial: `${BASE}images/couple-editorial.jpg`,
+    monochrome: `${BASE}images/couple-monochrome.jpg`,
+    garden: `${BASE}images/couple-garden.jpg`,
+    venue: `${BASE}images/venue-klgcc.jpg`,
   },
 };
 
@@ -139,7 +141,7 @@ export const TEMPLATES_CATALOG = [
     style: 'Editorial mobile frame',
     summary: 'Full-bleed moody cover, dynamic guest greeting (?to=), countdown, collapsible gift drawer, QR check-in modal, and interactive RSVP.',
     route: '/templates/luxury-02?to=Nama+Tamu',
-    previewImage: '/images/couple-editorial.jpg',
+    previewImage: `${BASE}images/couple-editorial.jpg`,
     palette: ['#FFFFFF', '#2C3333', '#DCAC61'],
   },
   {
@@ -150,7 +152,7 @@ export const TEMPLATES_CATALOG = [
     style: 'Social profile & stories',
     summary: 'Responsive 3-column Instagram Web layout with login-card cover, story highlights viewer, grid/feed toggle, and frosted countdown.',
     route: '/templates/instagram-v2?to=Nama+Tamu',
-    previewImage: '/images/couple-garden.jpg',
+    previewImage: `${BASE}images/couple-garden.jpg`,
     palette: ['#FFFFFF', '#262626', '#0095F6'],
   },
   {
@@ -161,7 +163,7 @@ export const TEMPLATES_CATALOG = [
     style: 'Split-screen burgundy & ink',
     summary: 'Fixed left monochrome portrait beside a 420px editorial column: staggered initials, 5-day heart calendar strip, watermarks, and masked gift cards.',
     route: '/templates/monochrome?to=Nama+Tamu',
-    previewImage: '/images/couple-monochrome.jpg',
+    previewImage: `${BASE}images/couple-monochrome.jpg`,
     palette: ['#F5F5F5', '#4A1414', '#252525'],
   },
   {
@@ -172,7 +174,7 @@ export const TEMPLATES_CATALOG = [
     style: 'Espresso & antique gold split',
     summary: '60/40 atmospheric pavilion split-screen, gunungan crest, batik parchment verse, arch event cards, ATM gift cards, and rotating music disc.',
     route: '/templates/java-heritage?to=Nama+Tamu',
-    previewImage: '/images/venue-klgcc.jpg',
+    previewImage: `${BASE}images/venue-klgcc.jpg`,
     palette: ['#1C1510', '#DCAC61', '#FAFAE1'],
   },
   {
@@ -183,7 +185,7 @@ export const TEMPLATES_CATALOG = [
     style: 'Warm taupe & cream magazine',
     summary: 'Warm taupe canvas with glassmorphic countdown, rotated 90° script couple sidebars, two-tier event date cards, and 5-swatch dress code.',
     route: '/templates/luxury-03?to=Nama+Tamu',
-    previewImage: '/images/couple-garden.jpg',
+    previewImage: `${BASE}images/couple-garden.jpg`,
     palette: ['#B09B7B', '#F3EDE3', '#4F4F4F'],
   },
   {
@@ -194,7 +196,7 @@ export const TEMPLATES_CATALOG = [
     style: 'Imperial crimson & silk cream',
     summary: 'Skippable multi-stage palace gate intro with fluttering butterflies, frosted arch hero, pausable slideshow, and numbered story.',
     route: '/templates/janji-peony?to=Nama+Tamu',
-    previewImage: '/images/couple-editorial.jpg',
+    previewImage: `${BASE}images/couple-editorial.jpg`,
     palette: ['#8B1E24', '#F8F7F2', '#C89D54'],
   },
   {
@@ -205,7 +207,7 @@ export const TEMPLATES_CATALOG = [
     style: 'Dark-mode interactive audio',
     summary: 'Spotify-inspired dark UI with animated equalizer cover, Popular Artists couple cards, playlist story tracks, and persistent mini-player.',
     route: '/templates/music-player?to=Nama+Tamu',
-    previewImage: '/images/couple-monochrome.jpg',
+    previewImage: `${BASE}images/couple-monochrome.jpg`,
     palette: ['#121212', '#1DB954', '#282828'],
   },
 ];

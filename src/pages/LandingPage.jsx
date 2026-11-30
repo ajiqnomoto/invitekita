@@ -192,7 +192,7 @@ export default function LandingPage() {
             <div className="ik-iframe-shell">
               <iframe
                 key={`${activeTemplate.slug}-${encodedGuest}`}
-                src={liveRoute}
+                src={`${import.meta.env.BASE_URL.replace(/\/$/, '')}${liveRoute}`}
                 title={`${activeTemplate.name} live preview`}
                 className={`ik-iframe ${device === 'mobile' ? 'is-mobile' : ''}`}
               />
