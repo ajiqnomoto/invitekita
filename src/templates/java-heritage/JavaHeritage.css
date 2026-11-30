@@ -1,0 +1,260 @@
+.jh-page {
+  min-height: 100dvh;
+  background: #1c1510;
+  color: #f0f0f0;
+  font-family: 'Poppins', system-ui, sans-serif;
+  display: flex;
+}
+
+.jh-serif {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.jh-script {
+  font-family: 'Great Vibes', cursive;
+}
+
+/* Desktop 60/40 Split */
+.jh-stage {
+  flex: 1;
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+  overflow: hidden;
+}
+
+.jh-stage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(28, 21, 16, 0.45) 0%, rgba(18, 12, 8, 0.88) 100%);
+}
+
+.jh-stage > * {
+  position: relative;
+  z-index: 1;
+}
+
+.jh-col {
+  width: 440px;
+  flex-shrink: 0;
+  background: #1c1510;
+  border-left: 1px solid rgba(220, 172, 97, 0.25);
+  overflow-x: clip;
+  position: relative;
+}
+
+/* Cover inside right col (or fullscreen on mobile) */
+.jh-cover {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 440px;
+  z-index: 50;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 56px 28px 40px;
+  text-align: center;
+  color: #ffffff;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
+}
+
+.jh-cover::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(28, 21, 16, 0.7), rgba(28, 21, 16, 0.25) 45%, rgba(28, 21, 16, 0.92));
+}
+
+.jh-cover > * {
+  position: relative;
+  z-index: 1;
+}
+
+.jh-cover.is-open {
+  transform: translateY(-100%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.jh-gold-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 24px;
+  background: linear-gradient(135deg, #dcac61, #a6782f);
+  color: #1c1510;
+  border: none;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.jh-crest {
+  width: 78px;
+  height: 78px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  border: 1.5px solid #dcac61;
+  display: grid;
+  place-items: center;
+  color: #fdd79a;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 26px;
+  background: rgba(220, 172, 97, 0.08);
+}
+
+.jh-section {
+  padding: 40px 24px;
+  border-bottom: 1px solid rgba(220, 172, 97, 0.16);
+}
+
+/* Parchment Batik Quote Card */
+.jh-parchment {
+  background: #fafae1;
+  color: #313131;
+  padding: 28px 22px;
+  border: 2px solid #dcac61;
+  outline: 4px solid rgba(220, 172, 97, 0.18);
+  text-align: center;
+}
+
+.jh-cd-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.jh-cd-box {
+  background: rgba(220, 172, 97, 0.1);
+  border: 1px solid rgba(220, 172, 97, 0.35);
+  border-radius: 8px;
+  padding: 10px 4px;
+  text-align: center;
+}
+
+/* Arch Event Card */
+.jh-arch-card {
+  border: 1.5px solid #dcac61;
+  border-radius: 140px 140px 16px 16px;
+  padding: 36px 20px 26px;
+  margin-bottom: 18px;
+  text-align: center;
+  background: linear-gradient(to bottom, rgba(220, 172, 97, 0.08), rgba(28, 21, 16, 0.95));
+}
+
+/* ATM Bank Card */
+.jh-atm-card {
+  background: linear-gradient(135deg, #f5f5f5, #dcdcdc);
+  color: #252525;
+  border-radius: 12px;
+  padding: 18px;
+  margin-top: 14px;
+  text-align: left;
+  position: relative;
+}
+
+.jh-emv-chip {
+  width: 34px;
+  height: 24px;
+  border-radius: 4px;
+  background: linear-gradient(135deg, #fdd79a, #a6782f);
+  margin-bottom: 12px;
+}
+
+.jh-swatches {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.jh-swatch {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid #dcac61;
+}
+
+.jh-input,
+.jh-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(220, 172, 97, 0.35);
+  background: #261d17;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.jh-back-pill {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: rgba(28, 21, 16, 0.88);
+  color: #fdd79a;
+  border: 1px solid rgba(220, 172, 97, 0.4);
+  border-radius: 999px;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.jh-fabs {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 45;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.jh-fab {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #dcac61;
+  color: #1c1510;
+  border: none;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.jh-fab.is-spinning {
+  animation: luxSpin 6s linear infinite;
+}
+
+@media (max-width: 900px) {
+  .jh-stage {
+    display: none;
+  }
+  .jh-col,
+  .jh-cover {
+    width: 100%;
+    border-left: none;
+  }
+}

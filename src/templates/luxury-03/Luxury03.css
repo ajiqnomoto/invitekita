@@ -1,0 +1,183 @@
+.lux3-page {
+  min-height: 100dvh;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  font-family: 'Hanken Grotesk', system-ui, sans-serif;
+  color: #4f4f4f;
+}
+
+.lux3-col {
+  width: 100%;
+  max-width: 480px;
+  min-height: 100dvh;
+  background: #b09b7b;
+  color: #ffffff;
+  overflow-x: clip;
+  position: relative;
+}
+
+.lux3-script {
+  font-family: 'Great Vibes', cursive;
+}
+
+.lux3-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.lux3-cover {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
+}
+
+.lux3-cover.is-open {
+  transform: translateY(-100%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.lux3-cover-inner {
+  width: 100%;
+  max-width: 480px;
+  height: 100dvh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 48px 28px;
+  text-align: center;
+  color: #ffffff;
+  position: relative;
+}
+
+.lux3-cover-inner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(176, 155, 123, 0.96) 0%, rgba(176, 155, 123, 0.25) 55%, rgba(0, 0, 0, 0.25) 100%);
+}
+
+.lux3-cover-inner > * {
+  position: relative;
+  z-index: 1;
+}
+
+.lux3-hero {
+  position: relative;
+  height: 580px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 36px 24px;
+  text-align: center;
+}
+
+.lux3-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, #b09b7b 0%, rgba(176, 155, 123, 0.2) 60%);
+}
+
+.lux3-hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+.lux3-glass-cd {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin: 18px 0;
+}
+
+.lux3-glass-tile {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 10px;
+  padding: 10px 4px;
+}
+
+/* Split Editorial Couple Card with Rotated 90deg Label */
+.lux3-couple-split {
+  display: grid;
+  grid-template-columns: 1fr 48px;
+  background: #f3ede3;
+  color: #4f4f4f;
+  margin-bottom: 18px;
+  overflow: hidden;
+}
+
+.lux3-couple-split.reverse {
+  grid-template-columns: 48px 1fr;
+}
+
+.lux3-rotated-strip {
+  background: #e8dfd1;
+  display: grid;
+  place-items: center;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-family: 'Great Vibes', cursive;
+  font-size: 28px;
+  color: #7c684d;
+}
+
+/* Shadow-lifted Two-Tier Event Card */
+.lux3-event-card {
+  background: #f3ede3;
+  color: #4f4f4f;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.lux3-event-body {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+}
+
+.lux3-event-strip {
+  background: #b09b7b;
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-family: 'Great Vibes', cursive;
+  font-size: 26px;
+}
+
+.lux3-cream-box {
+  background: #f3ede3;
+  color: #4f4f4f;
+  border-radius: 12px;
+  padding: 24px 20px;
+}
+
+.lux3-back-pill {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 70;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #4f4f4f;
+  border: 1px solid #d9d9d9;
+  border-radius: 999px;
+  font-size: 12px;
+  text-decoration: none;
+}
